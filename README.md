@@ -17,7 +17,7 @@ A comprehensive full-stack data analysis application built with React frontend a
 
 - Python 3.8 or higher
 - Node.js 16 or higher
-- npm or yarn package manager
+- npm package manager
 
 
 ## 🛠 Installation \& Setup
@@ -27,8 +27,8 @@ A comprehensive full-stack data analysis application built with React frontend a
 1. **Clone the repository**
 
 ```bash
-git clone <repository-url>
-cd <repository-name>
+git clone < https://github.com/Prathamkogta/Data-Analyzing-Bot-.git>
+cd <Data-Analysing-Bot->
 ```
 
 2. **Navigate to the backend directory**
@@ -59,7 +59,7 @@ source venv/bin/activate
 5. **Install Python dependencies**
 
 ```bash
-pip install fastapi uvicorn pandas numpy plotly statsmodels python-multipart openpyxl xlrd requests
+pip install -r requirements.txt
 ```
 
 
@@ -75,12 +75,6 @@ cd frontend
 
 ```bash
 npm install
-```
-
-Or if you prefer yarn:
-
-```bash
-yarn install
 ```
 
 3. **Install additional required packages** (if not already included)
@@ -120,7 +114,7 @@ python app.py
 Or alternatively:
 
 ```bash
-uvicorn app:app --host 0.0.0.0 --port 8000 --reload
+uvicorn app:app --reload 
 ```
 
 The backend server will start on `http://localhost:8000`
@@ -138,12 +132,6 @@ cd frontend
 
 ```bash
 npm start
-```
-
-Or with yarn:
-
-```bash
-yarn start
 ```
 
 The frontend application will start on `http://localhost:3000` and automatically open in your browser.
@@ -192,17 +180,6 @@ The frontend application will start on `http://localhost:3000` and automatically
     - **Missing Values**: Analyze and handle missing data
     - **Generate Reports**: Create comprehensive analysis reports
 4. **Interactive Chat**: Ask questions about your data using the AI chatbot
-
-## 🔧 Configuration
-
-### Environment Variables
-
-Create a `.env` file in the frontend directory (optional):
-
-```env
-REACT_APP_API_URL=http://localhost:8000
-GENERATE_SOURCEMAP=false
-```
 
 
 ### API Configuration
@@ -254,42 +231,5 @@ The Gemini API key is configured in `chat.py`. To use your own API key:
 - For production deployment, build the frontend with `npm run build`
 
 
-## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Push to the branch
-5. Create a Pull Request
-
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-***
-
-**Happy Analyzing!** 📊✨
-<span style="display:none">[^1][^10][^2][^3][^4][^5][^6][^7][^8][^9]</span>
-
-<div style="text-align: center">⁂</div>
-
-[^1]: FullReport.js
-
-[^2]: TimeSeriesAnalysis.js
-
-[^3]: CorrelationAnalysis.js
-
-[^4]: DataUpload.js
-
-[^5]: app.py
-
-[^6]: analyzer.py
-
-[^7]: analysis.py
-
-[^8]: upload.py
-
-[^9]: automated_analyzer.py
-
-[^10]: api.js
 
